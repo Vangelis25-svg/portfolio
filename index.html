@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Issaka | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+    <a href="#home" class="logo">Issaka<span>.</span></a>
+
+    <nav class="nav">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+    <main>
+
+      <header class="header">
+    <a href="#home" class="logo">Issaka<span>.</span></a>
+
+    <nav class="nav" id="nav">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="header-buttons">
+      <button class="icon-btn" id="theme-toggle" aria-label="Switch light or dark mode">🌙</button>
+      <button class="icon-btn menu-btn" id="menu-btn" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+            <div class="scene">
+        <div class="cube">
+          <div class="face front">HTML</div>
+          <div class="face back">CSS</div>
+          <div class="face right">JS</div>
+          <div class="face left">C#</div>
+          <div class="face top">SQL</div>
+          <div class="face bottom">NET</div>
+        </div>
+      </div>
+    </section>
+
+        <section class="section reveal" id="about">
+      <h2 class="section-title">About me</h2>
+      <p>
+        I'm an ICT Education student with a foundation in C#, ASP.NET, SQL
+        and networking. I've worked on educational software, database
+        applications and Moodle-based courseware.
+      </p>
+      <p>
+        My goal is to become a cybersecurity and networking professional,
+        help close Ghana's skills gap in this field, and one day train and
+        mentor others.
+      </p>
+    </section>
+
+        <section class="section reveal" id="skills">
+      <h2 class="section-title">Skills</h2>
+      <div class="skills-grid">
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">C#</div>
+        <div class="skill">ASP.NET</div>
+        <div class="skill">SQL Server</div>
+        <div class="skill">Networking</div>
+        <div class="skill">Moodle</div>
+      </div>
+    </section>
+
+        <section class="section reveal" id="projects">
+      <h2 class="section-title">Projects</h2>
+      <div class="projects-grid">
+
+        <article class="card tilt">
+          <h3>Moodle Course Site</h3>
+          <p>A Moodle course site built for delivering online lessons.</p>
+          <span class="tag">Moodle</span>
+        </article>
+
+        <article class="card tilt">
+          <h3>ASP.NET Contact Form</h3>
+          <p>A web form with validation, styling and file upload.</p>
+          <span class="tag">C#</span>
+          <span class="tag">ASP.NET</span>
+        </article>
+
+        <article class="card tilt">
+          <h3>This Portfolio</h3>
+          <p>A responsive site with a 3D cube, dark mode and animations.</p>
+          <span class="tag">HTML</span>
+          <span class="tag">CSS</span>
+          <span class="tag">JS</span>
+        </article>
+
+      </div>
+    </section>
+
+        <section class="section reveal" id="contact">
+      <h2 class="section-title">Contact</h2>
+      <form id="contact-form" novalidate>
+        <input type="text" id="name" placeholder="Your name">
+        <input type="email" id="email" placeholder="Your email">
+        <textarea id="message" rows="5" placeholder="Your message"></textarea>
+        <button type="submit" class="btn">Send message</button>
+        <p id="form-status"></p>
+      </form>
+    </section>
+
+  </main>
+    <footer class="footer">
+    <p>&copy; <span id="year"></span> Issaka. Built with HTML, CSS &amp; JavaScript.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
