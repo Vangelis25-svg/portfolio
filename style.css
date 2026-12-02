@@ -309,3 +309,53 @@ a {
     flex-direction: column;
     gap: 0;
     background: var(--bg);
+    text-align: center;
+  }
+
+  .nav.open {
+    display: flex;
+  }
+
+  .nav a {
+    padding: 1rem;
+  }
+
+  .hero {
+    flex-direction: column-reverse;
+    justify-content: center;
+    text-align: center;
+    padding-top: 3rem;
+  }
+
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  .intro {
+    margin: 0 auto;
+  }
+
+  .scene {
+    width: 150px;
+    height: 150px;
+    margin: 3rem auto 2rem;
+  }
+
+  .face {
+    width: 150px;
+    height: 150px;
+    font-size: 1.5rem;
+  }
+
+  .front  { transform: rotateY(0deg)   translateZ(75px); }
+  .back   { transform: rotateY(180deg) translateZ(75px); }
+  .right  { transform: rotateY(90deg)  translateZ(75px); }
+  .left   { transform: rotateY(-90deg) translateZ(75px); }
+  .top    { transform: rotateX(90deg)  translateZ(75px); }
+  .bottom { transform: rotateX(-90deg) translateZ(75px); }
+
+}
